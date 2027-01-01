@@ -11,17 +11,18 @@ A comprehensive reference documenting the canonical story of every Resident Evil
 - `README.pt-eu.md`: European Portuguese translation
 - `README.it.md`: Italian translation
 - `README.es.md`: Spanish translation
+- `README.el.md`: Greek translation
 - `.claude/`: Project configuration, commands, and specs
 
 ## Translations
 
-All five language versions must stay in sync. When updating content:
+All six language versions must stay in sync. When updating content:
 
 1. Make changes to the English `README.md` first
-2. Apply the same changes to all four translations
+2. Apply the same changes to all five translations
 3. Mermaid diagrams, game titles, character names, and technical terms remain in English across all versions
 4. Section headers for metadata use the target language: "Resumo do Enredo" instead of "Plot Summary"
-5. Use `/update-timeline` which will prompt for all five versions
+5. Use `/update-timeline` which will prompt for all six versions
 
 ## Content Conventions
 
